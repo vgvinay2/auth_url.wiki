@@ -2,8 +2,8 @@
 `POST` https://localhost:3000/api/users
 
 #### user
-facebook
-gplus
+SIGNUP
+
 
 #### Parameters
 ```json
