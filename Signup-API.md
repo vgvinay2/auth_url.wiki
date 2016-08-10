@@ -1,11 +1,10 @@
 #### Definition
 `POST` https://localhost:3000/api/users
 
-#### user
-SIGNUP
+#### user singnup
 
 
-#### Parameters
+#### Request Parameters
 ```json
 {
   "email":"example@gmail.com", 
@@ -13,9 +12,9 @@ SIGNUP
   "name":"user"
 }
 ```
-#### Result Format
+#### Response
 
-`200 Ok`
+`status-code:` `200 Ok`
 ```json
 {
   "user": {
@@ -29,8 +28,7 @@ SIGNUP
 ```
 
 ---
-
-`422 Unprocessable Entity`
+`Error status-code:` `422 Unprocessable Entity`
 ```json
 {
   "error": "Email and password cant blank!"
